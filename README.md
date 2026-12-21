@@ -1,12 +1,18 @@
-# KC1 research reproducibility package (16 December 2026)
+# KC1 research reproducibility package (v1.0.0)
+## Download and Reproduce the Study
 
-This private working snapshot accompanies the revised research manuscript of Faiqa Qaisar. It includes the supplied KC1.csv and unmodified original extracted output files, and independently executed replication/extension scripts and numerical results. The original supplied KC1_experiment.ipynb is included unmodified. Source review and a non-SHAP replay of its analysis cells confirmed all seven generated non-SHAP CSVs exactly (parsed dataframes), including the original eight-feature reduction. The original SHAP code and saved outputs were inspected, and the ten printed SHAP scores match the archived data to their displayed precision; SHAP was unavailable in the local replay environment. Subsequently, the author supplied both Colab rerun ZIPs; the original rerun matched all ten archived output files byte-for-byte, including SHAP.
+Download and extract [KC1_Reproducibility_Package_v1.0.0.zip](KC1_Reproducibility_Package_v1.0.0.zip).
 
-Dataset: Shepperd, M., Song, Q., Sun, Z., and Mair, C. (2018), *MDP data sets (D' and D'') - zipped up*. Figshare, DOI https://doi.org/10.6084/m9.figshare.6071675, CC BY 4.0 per the item record. Collection DOI https://doi.org/10.6084/m9.figshare.c.4054940.v1. User-supplied CSV SHA-256: ca45d2b036d581399a6184e8ae877f5375e0d7a765f47e25ac3e1780e6978804. Exact archive-to-CSV lineage has not been independently byte verified. Retain attribution and document any conversion before redistribution.
+The archive contains the dataset, notebooks, scripts, experimental results, figures, dataset attribution and reproducibility instructions.
+
+This public reproducibility package accompanies the revised research manuscript of Faiqa Qaisar. It includes the supplied KC1.csv and unmodified original extracted output files, and independently executed replication/extension scripts and numerical results. The original supplied KC1_experiment.ipynb is included unmodified. Source review and a non-SHAP replay of its analysis cells confirmed all seven generated non-SHAP CSVs exactly (parsed dataframes), including the original eight-feature reduction. The original SHAP code and saved outputs were inspected, and the ten printed SHAP scores match the archived data to their displayed precision; SHAP was unavailable in the local replay environment. Subsequently, the author supplied both Colab rerun ZIPs; the original rerun matched all ten archived output files byte-for-byte, including SHAP.
+
+Dataset: Shepperd, M., Song, Q., Sun, Z., and Mair, C. (2018), *MDP data sets (D' and D'') - zipped up*. Figshare, DOI https://doi.org/10.6084/m9.figshare.6071675, CC BY 4.0 per the item record. Collection DOI https://doi.org/10.6084/m9.figshare.c.4054940.v1. User-supplied CSV SHA-256: ca45d2b036d581399a6184e8ae877f5375e0d7a765f47e25ac3e1780e6978804. The CSV has been verified against the original cleaned D'' KC1 ARFF dataset. All 1,183 rows, 21 predictors, defect labels and row order match exactly after numeric parsing. The original conversion procedure remains undocumented.
 
 ## Run
-Use Python 3.12.16 and pinned dependencies in requirements.txt. From this directory:
+Extract the reproducibility ZIP and open the extracted project directory. Use Python 3.12.16 and install the pinned dependencies from requirements.txt before running the following commands:
 ```
+pip install -r requirements.txt
 python run_experiments.py --data KC1.csv --original original_outputs --out results --jobs 6
 python sensitivity.py
 python make_figures.py
@@ -58,3 +64,4 @@ https://creativecommons.org/licenses/by/4.0/
 All 1,183 rows, 21 predictors, defect labels
 and row order have been verified to match
 the original ARFF dataset.
+The redistributed dataset is provided in CSV format instead of ARFF. The CC BY 4.0 license applies specifically to the source dataset.
