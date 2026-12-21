@@ -41,4 +41,20 @@ The original rerun matches all 10 files byte-for-byte, including the 21-feature 
 - results/threshold_sensitivity.csv: additional RF threshold sensitivity; results/error_profiles.csv: fixed holdout category profiles.
 - figures/: generated from results using make_figures.py.
 
-This snapshot is delivered privately, not deposited at a publicly accessible DOI. The author has supplied both verified rerun archives. Before submission, retain original-run software versions and logs if available, review the code and results, confirm author declarations and dataset lineage, and deposit a versioned package with attribution.
+This repository contains the KC1 research reproducibility package. The dataset has been verified against the original Figshare D'' archive. Both author-supplied experimental rerun archives have been verified. A versioned Zenodo archive and DOI will be created before formal submission.
+## Dataset Attribution
+
+Dataset: Cleaned NASA MDP KC1 (D'')
+
+Creators: Martin Shepperd, Qinbao Song,
+Zhongbin Sun and Carolyn Mair (2018).
+
+Source: https://doi.org/10.6084/m9.figshare.6071675
+
+License: CC BY 4.0
+
+https://creativecommons.org/licenses/by/4.0/
+
+All 1,183 rows, 21 predictors, defect labels
+and row order have been verified to match
+the original ARFF dataset.
