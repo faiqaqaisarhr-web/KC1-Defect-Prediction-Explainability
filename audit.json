@@ -1,0 +1,28 @@
+{
+  "rows": 1183,
+  "predictors": 21,
+  "class_counts": {
+    "N": 869,
+    "Y": 314
+  },
+  "missing": 0,
+  "duplicate_full_rows": 0,
+  "duplicate_predictor_rows": 0,
+  "conflicting_feature_vectors": 0,
+  "constant_predictors": 0,
+  "identical_predictor_pairs": 0,
+  "negative_values": 0,
+  "zero_LOC_TOTAL": 0,
+  "high_corr_pairs": 68,
+  "fixed_train_order_exact": true,
+  "fixed_test_order_exact": true,
+  "fixed_train_size": 946,
+  "fixed_test_size": 237,
+  "fixed_test_positive": 63,
+  "data_sha256": "ca45d2b036d581399a6184e8ae877f5375e0d7a765f47e25ac3e1780e6978804",
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0"
+}
