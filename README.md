@@ -47,7 +47,8 @@ The original rerun matches all 10 files byte-for-byte, including the 21-feature 
 - results/threshold_sensitivity.csv: additional RF threshold sensitivity; results/error_profiles.csv: fixed holdout category profiles.
 - figures/: generated from results using make_figures.py.
 
-This repository contains the KC1 research reproducibility package. The dataset has been verified against the original Figshare D'' archive. Both author-supplied experimental rerun archives have been verified. A versioned Zenodo archive and DOI will be created before formal submission.
+This repository contains the KC1 research reproducibility package. The dataset has been verified against the original Figshare D'' archive. Both author-supplied experimental rerun archives have been verified. The reproducibility package (v1.0.0) is permanently archived on Zenodo and publicly accessible at https://doi.org/10.5281/zenodo.25500256.
+
 ## Dataset Attribution
 
 Dataset: Cleaned NASA MDP KC1 (D'')
